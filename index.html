@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Course Enrollment</title>
+</head>
+
+<body>
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">Course Enrollment</h2>
+
+        <form id="enrollForm">
+            <div class="form-group">
+                <label>Student Name</label>
+                <input type="text" id="sname" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mobile</label>
+                <input type="text" id="mobile" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label>Course</label>
+                <select id="course" class="form-control" required>
+                    <option value="">Select Course</option>
+                    <option value="Java Developer">Java Developer</option>
+                    <option value="Frontend">Frontend</option>
+                    <option value="Backend">Backend</option>
+                    <option value="Full Stack">Full Stack</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Total Fees</label>
+                <input type="number" id="fees" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label>Paid Amount</label>
+                <input type="number" id="paid" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label>Admission Date</label>
+                <input type="date" id="admDate" class="form-control" required>
+            </div>
+
+            <button type="submit" id="submitBtn" class="btn btn-primary">Add Enrollment</button>
+        </form>
+
+        <hr>
+
+        <table class="table table-bordered enroll-table">
+            <thead>
+                <tr>
+                    <th>Sr No</th>
+                    <th>Name</th>
+                    <th>Mobile</th>
+                    <th>Course</th>
+                    <th>Fees</th>
+                    <th>Paid</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="enrollContainer"></tbody>
+        </table>
+    </div>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
